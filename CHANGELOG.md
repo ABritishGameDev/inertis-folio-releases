@@ -2,6 +2,26 @@
 
 Installers for each version are on the [Releases page](https://github.com/ABritishGameDev/inertis-folio-releases/releases). All versions so far are pre-releases.
 
+## 0.7.0 (27 December 2026)
+
+These are our own planned improvements.
+
+**New**
+- **Guided setup.** Choose folders, file types and exclusions, see an estimate, and browse while the first scan runs.
+- **Demo library.** A few original textures, models and sounds to try Folio with.
+- **Materials.** Texture maps grouped by name, with missing maps, size differences, a lit sample and manual corrections.
+- **Projects** workspace with notes, a status for each file, a missing file check, exportable lists and copying to a folder.
+- glTF, GLB and binary PLY models can be previewed.
+- Saved searches, and filters for folder, drive, main colour, date, licence, project and duplicates.
+
+**Improved**
+- 3D preview has lighting, material colours, bounding boxes, sizes and missing file warnings.
+- Similar images can be compared side by side, with a warning when a copy is used in a project.
+- Licence records hold purchase cost and a receipt reference, and projects can export their credits.
+
+**Good to know**
+- Folio upgrades your catalogue the first time it opens, after making a checked copy. Older versions cannot open the upgraded catalogue.
+
 ## 0.6.4 (22 December 2026)
 
 **New**

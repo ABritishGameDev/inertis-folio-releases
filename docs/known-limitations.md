@@ -1,18 +1,18 @@
 # Known limitations
 
-For version 0.6.4, a public preview.
+For version 0.7.0, a public preview.
 
 ## Finding and organising
 
 - Files that are moved or renamed outside Folio are not relinked. The old entry becomes unavailable and the new file starts without your tags.
-- Texture maps are recognised by name, but not grouped into one material.
+- Materials are grouped by file name within a folder. Unusual names may need correcting by hand.
 - Image size and triangle filters only match files that Folio has analysed.
 - Scanning is started by you, or by an optional timed rescan. Folio does not watch folders live.
 
 ## Previews
 
 - FBX, USD, Blender, EXR, HDR and SVG have no preview.
-- Models show shape only: no materials, rigs or animation.
+- Models show shape and flat material colours: no image textures, rigs or animation.
 - Only WAV files play. Video has no sound.
 - The preview is a scaled copy without colour management. Do not use it to judge exact colour.
 - Previews run in a separate, limited process, which is not a full security sandbox.

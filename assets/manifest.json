@@ -1,110 +1,120 @@
 {
   "product": "Inertis Folio",
-  "version": "0.6.4",
+  "version": "0.7.0",
   "captured": "2026-12-27",
-  "method": "Real application windows of the public release, captured on Windows Server 2025 (GitHub-hosted runner)",
+  "method": "Real windows of version 0.7.0, captured on Windows Server 2025 (GitHub-hosted runner)",
   "content": "Original demonstration content by Inertis Studios",
   "screenshots": [
     {
       "file": "assets/screenshots/01-main-library.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/02-large-thumbnails.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/03-filters.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/04-asset-metadata.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/05-material-maps.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/06-3d-model-preview.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/07-audio-preview.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/08-exact-duplicates.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/09-similar-images.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/10-project-collection.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/11-licence-manager.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/12-storage-report.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "size": "1920x1080"
     },
     {
       "file": "assets/screenshots/13-overview.png",
-      "version": "0.6.4",
+      "version": "0.7.0",
+      "size": "1920x1080"
+    },
+    {
+      "file": "assets/screenshots/14-3d-inspection.png",
+      "version": "0.7.0",
+      "size": "1920x1080"
+    },
+    {
+      "file": "assets/screenshots/15-guided-setup.png",
+      "version": "0.7.0",
       "size": "1920x1080"
     }
   ],
   "demonstrations": [
     {
       "file": "assets/demonstrations/find-a-texture.gif",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "edited": "Pauses changed for reading and duration"
     },
     {
       "file": "assets/demonstrations/find-a-texture.mp4",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "edited": "Pauses changed for reading and duration"
     },
     {
       "file": "assets/demonstrations/overview.mp4",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "edited": "Pauses changed for reading and duration; captions added"
     },
     {
       "file": "assets/demonstrations/preview-a-model.gif",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "edited": "Pauses changed for reading and duration"
     },
     {
       "file": "assets/demonstrations/preview-a-model.mp4",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "edited": "Pauses changed for reading and duration"
     },
     {
       "file": "assets/demonstrations/review-duplicates.gif",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "edited": "Pauses changed for reading and duration"
     },
     {
       "file": "assets/demonstrations/review-duplicates.mp4",
-      "version": "0.6.4",
+      "version": "0.7.0",
       "edited": "Pauses changed for reading and duration"
     }
   ]

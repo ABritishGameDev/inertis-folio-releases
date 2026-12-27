@@ -8,7 +8,7 @@ The installer is not code-signed yet. If you downloaded it from this repository,
 
 1. Choose **Scan library** and wait for it to finish.
 2. Check that the file type is in the [format table](docs/compatibility.md). Folio skips types it does not know.
-3. Look at **Library exclusions**. A folder name listed there is skipped everywhere.
+3. Look at **Library options**. A folder name listed there is skipped everywhere.
 4. Press **Clear** next to the search box, and set **Browse** to **All assets**.
 
 ## Assets are marked unavailable

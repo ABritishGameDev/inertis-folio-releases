@@ -5,10 +5,12 @@ This takes about five minutes.
 ## 1. Add your first library
 
 1. [Install Folio](../INSTALLATION.md) and open it.
-2. Choose **+ Add library** and pick a folder. Start with one folder you know, not a whole drive.
-3. Choose **Scan library**.
+2. Choose **Set up my library** and pick a folder. Start with one folder you know, not a whole drive.
+3. Choose what to include, check the estimate, and start. You can browse while it scans.
 
-Folio reads the folder and lists what it finds. Nothing is moved or changed. To try it without your own files, use the [example library](examples.md).
+Folio reads the folder and lists what it finds. Nothing is moved or changed. To try it without your own files, choose **Try the demo library**.
+
+<img src="../assets/screenshots/15-guided-setup.png" alt="The setup guide with two choices: set up my library, or try the demo library" width="100%">
 
 <img src="../assets/screenshots/01-main-library.png" alt="A scanned library shown as a grid" width="100%">
 
@@ -24,7 +26,7 @@ Folio reads the folder and lists what it finds. Nothing is moved or changed. To 
 Select an asset. The **Inspector** on the right shows it.
 
 - Images: zoom, pan and view a single colour channel.
-- Models: rotate, zoom and switch to wireframe.
+- Models: rotate, zoom, measure, and change the display and light.
 - WAV files: see the waveform and play it.
 
 ## 4. Make it easy to find again
@@ -40,7 +42,7 @@ To change several at once, Ctrl-click them and choose **Batch edit**. Undo and r
 1. Under **Groups**, choose **+ New** and make a project.
 2. Select some assets, choose **Group**, and add them.
 
-The project holds references, so nothing is copied.
+The project holds references, so nothing is copied. Open **Projects** to add notes, mark assets as approved, or check that every file is still there.
 
 ## 6. Check for wasted space
 

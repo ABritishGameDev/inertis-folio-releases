@@ -1,6 +1,6 @@
 # Installing Folio
 
-Current version: **0.6.4** (22 December 2026), Windows 10 (1809 or later) or Windows 11, 64-bit.
+Current version: **0.7.0** (27 December 2026), Windows 10 (1809 or later) or Windows 11, 64-bit.
 
 ## Before you start
 
@@ -12,7 +12,7 @@ You need about 200 MB of free space, plus room for preview images as your librar
 
 ## Install
 
-1. Download [`InertisFolio-0.6.4-Setup.exe`](https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.4/InertisFolio-0.6.4-Setup.exe).
+1. Download [`InertisFolio-0.7.0-Setup.exe`](https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.7.0/InertisFolio-0.7.0-Setup.exe).
 2. Check the file if you like (see below).
 3. Run it. If SmartScreen appears and you downloaded the file from this page, choose **More info**, then **Run anyway**.
 4. Choose where to install it, and tick the desktop shortcut if you want one.
@@ -20,19 +20,19 @@ You need about 200 MB of free space, plus room for preview images as your librar
 
 ## Check the download
 
-The published SHA-256 of `InertisFolio-0.6.4-Setup.exe` is:
+The published SHA-256 of `InertisFolio-0.7.0-Setup.exe` is:
 
 ```
-a49b69ee9d7926311415e56a4fdf3ac85e5ac3489e0fda0518e655ec4553ab99
+982ae6195d8ff4f3fa204c1df10f35b509189d2dbf0e546061fb16570fc19b2f
 ```
 
 In PowerShell, in the folder that holds the download:
 
 ```powershell
-Get-FileHash .\InertisFolio-0.6.4-Setup.exe -Algorithm SHA256
+Get-FileHash .\InertisFolio-0.7.0-Setup.exe -Algorithm SHA256
 ```
 
-The two values must match (upper or lower case does not matter). The same value is in `InertisFolio-0.6.4-Setup.exe.sha256.txt` on the [release page](https://github.com/ABritishGameDev/inertis-folio-releases/releases/tag/v0.6.4). A matching checksum proves you have the file we published. It is not a substitute for a code signature.
+The two values must match (upper or lower case does not matter). The same value is in `InertisFolio-0.7.0-Setup.exe.sha256.txt` on the [release page](https://github.com/ABritishGameDev/inertis-folio-releases/releases/tag/v0.7.0). A matching checksum proves you have the file we published. It is not a substitute for a code signature.
 
 ## Update
 

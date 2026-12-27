@@ -1,12 +1,11 @@
 # Format compatibility
 
-For version 0.6.4. We opened a sample of every format in the first four groups with this version. Real files vary, so an unusual variant may still not preview.
+For version 0.7.0. We opened a sample of the main formats in the first four groups. Real files vary, so an unusual variant may still not preview.
 
 **What the words mean**
 
 - **Full preview**: thumbnail, larger interactive preview and technical details.
 - **Partial**: a useful preview with something left out, as noted.
-- **Details only**: technical details without a picture.
 - **Needs FFmpeg**: works after you install FFmpeg yourself.
 - **Listed**: found, searched, tagged, rated, grouped and licensed, without a preview.
 - **Unsupported**: not picked up by a scan.
@@ -18,8 +17,8 @@ For version 0.6.4. We opened a sample of every format in the first four groups w
 | | PSD | Partial | The flattened image, not layers |
 | | SVG, EXR, HDR | Listed | |
 | **3D models** | OBJ, STL | Partial | Shape and wireframe, no textures. Up to 24 MB and 150,000 triangles |
-| | PLY | Partial | ASCII files only |
-| | glTF, GLB | Details only | Counts of meshes, materials and animations |
+| | PLY | Partial | ASCII and binary |
+| | glTF, GLB | Partial | Shape and flat material colours, up to 64 MB. No textures, animation or compressed (Draco) models |
 | | FBX, USD, Blender | Listed | |
 | **Audio** | WAV | Full preview | PCM files. Waveform, details and playback up to 32 MB |
 | | MP3, FLAC, OGG, M4A | Needs FFmpeg | Details only, no playback |

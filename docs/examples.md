@@ -1,5 +1,7 @@
 # Example library
 
+The quickest way to try Folio is **Try the demo library** in the setup guide. You can open the guide again from **Help**. The larger library below has more to find.
+
 [`medieval-workshop-library.zip`](../examples/medieval-workshop-library.zip) (9 MB) is a small library for trying Folio. We made everything in it: the textures, models and sounds are generated original work.
 
 | Folder | Holds |

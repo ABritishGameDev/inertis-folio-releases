@@ -1,6 +1,6 @@
 # Privacy
 
-This page describes what Folio 0.6.4 does with your data. It is a factual description of the software, not a legal policy.
+This page describes what Folio 0.7.0 does with your data. It is a factual description of the software, not a legal policy.
 
 ## In short
 

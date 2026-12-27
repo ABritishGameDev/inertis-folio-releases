@@ -2,7 +2,7 @@
 
 ## Your files
 
-**Does Folio move, copy or rename my files?** No. It reads them where they are.
+**Does Folio move, copy or rename my files?** No. It reads them where they are. The one time it copies anything is when you choose **Copy to folder** for a project, and that never replaces an existing file.
 
 **Can it delete anything?** No. There is no delete, move or replace command for original files. You remove duplicates yourself in File Explorer.
 
@@ -16,7 +16,7 @@
 
 **Can I find something without knowing its name?** Often. Search looks at folders, tags and notes as well, and you can filter by type, size, rating and colour label. Similar image search finds resized or edited versions of a picture you do have.
 
-**Does it search by the colours in an image?** No. Colour labels are ones you set yourself.
+**Does it search by the colours in an image?** Yes, by main colour, such as brown or blue, for images Folio has analysed. Colour labels are separate, and you set those yourself.
 
 **Does it use AI?** No. Similar image search uses a simple visual fingerprint, worked out on your PC.
 
@@ -38,6 +38,6 @@
 
 ## Limits
 
-**How many files can it handle?** We have tested with generated libraries, not yet with a wide range of real ones, so we do not quote a number. Start with one folder and add more as you go.
+**How many files can it handle?** We measured generated libraries of up to 100,000 tiny files on one Linux test machine. The first scan of 100,000 took about 8 seconds and a search took under a tenth of a second. Real files, thumbnails, hard drives and your PC will be slower, so treat that as a sign that the catalogue copes, not a promise.
 
 **Is there a Mac or Linux version?** No.

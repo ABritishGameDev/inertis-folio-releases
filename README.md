@@ -5,11 +5,11 @@
 <p align="center"><b>Your entire creative library.</b><br>A free Windows app for artists and game developers with thousands of textures, models and sounds spread across folders and drives. Search them all in one place, preview them, and leave every file exactly where it is.</p>
 
 <p align="center">
-<a href="https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.4/InertisFolio-0.6.4-Setup.exe"><img src="assets/branding/button-download.png" alt="Download Folio 0.6.4 for Windows" height="46"></a>
+<a href="https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.7.0/InertisFolio-0.7.0-Setup.exe"><img src="assets/branding/button-download.png" alt="Download Folio 0.7.0 for Windows" height="46"></a>
 </p>
 
 <p align="center">
-<b>Free</b> · Public preview · Windows 10 (1809 or later) or Windows 11, 64-bit · 16 MB download<br>
+<b>Free</b> · Public preview · Windows 10 (1809 or later) or Windows 11, 64-bit · 19 MB download<br>
 <a href="https://inertisstudios.co.uk/software/folio">Website</a> · <a href="docs/getting-started.md">Getting started</a> · <a href="docs/features.md">Documentation</a> · <a href="https://github.com/ABritishGameDev/inertis-folio-releases/releases">All releases</a> · <a href="https://ko-fi.com/inertisstudios">Support on Ko-fi</a>
 </p>
 
@@ -37,13 +37,17 @@ Point Folio at the folders and drives where your creative files live. It builds 
 
 **Preview a model without opening a 3D program.**
 
-<img src="assets/demonstrations/preview-a-model.gif" alt="An anvil model rotating in Folio's preview, then shown as a wireframe" width="100%">
+<img src="assets/demonstrations/preview-a-model.gif" alt="An anvil model rotating in Folio's preview, then shown with its material colour and a bounding box" width="100%">
+
+**See a material as one thing, not six files.**
+
+<img src="assets/screenshots/05-material-maps.png" alt="The Materials workspace with five castle stone maps grouped together and a lit sample of the surface" width="100%">
 
 **Review duplicates and similar images.**
 
 <img src="assets/demonstrations/review-duplicates.gif" alt="Folio's Duplicates workspace listing identical files and similar images" width="100%">
 
-<sub>Recorded from the public 0.6.4 build on Windows. Waiting time between steps is shortened. [Watch the overview video](assets/demonstrations/overview.mp4).</sub>
+<sub>Recorded from the 0.7.0 build on Windows. Waiting time between steps is shortened. [Watch the overview video](assets/demonstrations/overview.mp4).</sub>
 
 ## Find the asset you remember, even when you have forgotten its filename
 
@@ -51,11 +55,11 @@ You might remember that it was a stone wall, that it was tileable, or that you u
 
 - **Search** covers file names, folder paths, tags and notes together.
 - **Browse** by type: 3D models, images and textures, audio, video, fonts, documents and more.
-- **Filter** by extension, file size, image size, triangle count, rating, colour label and availability.
-- **Save a search** as a smart collection that keeps itself up to date.
+- **Filter** by name, folder, drive, extension, tag, main colour, date, file size, image size, triangle count, rating, licence, project and duplicates.
+- **Save a search**, or turn it into a smart collection that keeps itself up to date.
 - **Look for lookalikes** with similar image search, which finds resized or edited copies.
 
-<img src="assets/screenshots/03-filters.png" alt="Folio's advanced filters set to PNG files at least 512 pixels wide with a rating of 4 or more" width="100%">
+<img src="assets/screenshots/03-filters.png" alt="Folio's filters, from folder and drive to main colour, licence, project and duplicates" width="100%">
 
 ### How it treats your files
 
@@ -75,8 +79,8 @@ You might remember that it was a stone wall, that it was tileable, or that you u
 
 | | |
 | --- | --- |
-| <img src="assets/screenshots/05-material-maps.png" alt="Castle stone base colour, normal, height, roughness and ambient occlusion maps side by side"> **Texture maps.** See base colour, normal, roughness and other maps, and inspect each colour channel. | <img src="assets/screenshots/06-3d-model-preview.png" alt="An anvil model in Folio's preview panel"> **3D preview.** Rotate, zoom and switch to wireframe for OBJ, STL and ASCII PLY. |
-| <img src="assets/screenshots/07-audio-preview.png" alt="Four forge sounds with waveforms"> **Audio.** Waveforms and playback for WAV files. | <img src="assets/screenshots/10-project-collection.png" alt="A Blacksmith scene project collecting models, textures and sounds"> **Projects and collections.** Gather assets by reference. |
+| <img src="assets/screenshots/15-guided-setup.png" alt="Folio's setup guide offering to set up a library or try the demo library"> **Guided setup.** Pick folders, see how much there is, and browse while it scans. | <img src="assets/screenshots/14-3d-inspection.png" alt="An anvil model with its bounding box, material colour and size"> **3D inspection.** Turn, zoom and measure OBJ, STL, PLY, glTF and GLB models. |
+| <img src="assets/screenshots/07-audio-preview.png" alt="Four forge sounds with waveforms"> **Audio.** Waveforms and playback for WAV files. | <img src="assets/screenshots/10-project-collection.png" alt="A Blacksmith scene project with a status and licence for each asset"> **Projects.** Gather assets by reference, with notes, a status and a missing file check. |
 | <img src="assets/screenshots/08-exact-duplicates.png" alt="Duplicate groups with file locations and recoverable space"> **Duplicates.** Identical files, where they are and what they cost you. | <img src="assets/screenshots/11-licence-manager.png" alt="A licence record with creator, permissions and credit text"> **Licences.** Permissions, credit lines and warnings for anything without a record. |
 
 [See every feature](docs/features.md)
@@ -84,20 +88,20 @@ You might remember that it was a stone wall, that it was tileable, or that you u
 ## Getting started
 
 1. Install Folio and open it.
-2. Choose **+ Add library** and pick a folder with some textures, models or sounds in it. Start with one folder, not a whole drive.
-3. Choose **Scan library**. Your files appear in the grid.
+2. Choose **Set up my library** and pick a folder with some textures, models or sounds in it. Start with one folder, not a whole drive.
+3. Check the estimate and start. You can browse while it scans.
 4. Type a word in the search box, or press **Ctrl+K** to jump there.
 5. Select an asset, open **Metadata**, add a tag and a rating, then **Save metadata**.
 
-No assets to hand? Use the [medieval workshop example library](docs/examples.md). The longer version is in [Getting started](docs/getting-started.md).
+No assets to hand? Choose **Try the demo library** instead. The longer version is in [Getting started](docs/getting-started.md).
 
 ## System requirements
 
 | | |
 | --- | --- |
 | **Operating system** | Windows 10 (version 1809 or later) or Windows 11, 64-bit |
-| **Download** | 16 MB |
-| **Installed size** | 49 MB |
+| **Download** | 19 MB |
+| **Installed size** | (measured on release) |
 | **Your library** | Stays where it is. Folio adds a catalogue and small preview images |
 | **Other downloads** | None. FFmpeg is optional, for video frames and compressed audio details |
 | **Graphics card** | Not needed. Previews are drawn by the processor |
@@ -107,11 +111,11 @@ No minimum processor or memory has been measured yet. [More detail](docs/system-
 
 ## Installation
 
-1. [Download `InertisFolio-0.6.4-Setup.exe`](https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.6.4/InertisFolio-0.6.4-Setup.exe) from this repository.
+1. [Download `InertisFolio-0.7.0-Setup.exe`](https://github.com/ABritishGameDev/inertis-folio-releases/releases/download/v0.7.0/InertisFolio-0.7.0-Setup.exe) from this repository.
 2. Run it. It installs for your user account and does not need administrator rights in normal use.
 3. The installer is **not code-signed yet**, so SmartScreen may warn about an unknown publisher. If you downloaded it from this page, choose **More info**, then **Run anyway**. Keep your antivirus on.
 
-SHA-256: `a49b69ee9d7926311415e56a4fdf3ac85e5ac3489e0fda0518e655ec4553ab99`
+SHA-256: `982ae6195d8ff4f3fa204c1df10f35b509189d2dbf0e546061fb16570fc19b2f`
 
 [Checking the file, updating and uninstalling](INSTALLATION.md)
 
@@ -120,8 +124,7 @@ SHA-256: `a49b69ee9d7926311415e56a4fdf3ac85e5ac3489e0fda0518e655ec4553ab99`
 | Support | Formats |
 | --- | --- |
 | **Full preview** | PNG, JPEG, BMP, WebP, TIFF, TGA · WAV (PCM) · plain text, Markdown, common source code, JSON and XML |
-| **Partial preview** | DDS, PSD (flattened image) · OBJ, STL, ASCII PLY (shape only, no materials) |
-| **Details only** | glTF and GLB (mesh, material and animation counts) |
+| **Partial preview** | DDS, PSD (flattened image) · OBJ, STL, PLY, glTF, GLB (shape and flat material colours, no textures) |
 | **Needs FFmpeg installed** | MP4, MOV, AVI, MKV, WebM (still frames and a short silent clip) · MP3, FLAC, OGG, M4A (details only) |
 | **Listed, no preview** | FBX, USD, Blender, EXR, HDR, SVG, Unreal, Unity and Roblox files, PDF, Word, fonts, archives |
 
@@ -129,13 +132,13 @@ Listed files can still be searched, tagged, rated, grouped and licensed. [Full f
 
 ## Included examples
 
-A small medieval workshop library, made by us for this purpose, is in [`examples/`](examples): textures with their maps, models, sounds and some deliberate duplicates. [How to use it](docs/examples.md)
+A small demo library is built in. A larger medieval workshop library, also made by us, is in [`examples/`](examples): textures with their maps, models, sounds and some deliberate duplicates. [How to use it](docs/examples.md)
 
 ## Frequently asked questions
 
 **Is it really free?** Yes. No account, trial, limits or locked features.
 
-**Can it damage my files?** Folio opens originals for reading only. It has no command to delete, move or rename them.
+**Can it damage my files?** Folio opens originals for reading only. It has no command to delete, move or rename them. Copying a project to a folder makes new copies, and never replaces a file.
 
 **Does it use AI?** No.
 
@@ -146,7 +149,7 @@ A small medieval workshop library, made by us for this purpose, is in [`examples
 ## Known limitations
 
 - FBX, USD and Blender files are listed but not previewed.
-- Texture maps are recognised from their names. They are not grouped into a single material yet.
+- Materials are grouped from file names, so unusual names may need correcting by hand.
 - Moved or renamed files are not relinked automatically.
 - Deleting a catalogue without a backup loses your tags and notes, so keep automatic backups on.
 
@@ -162,7 +165,7 @@ A small medieval workshop library, made by us for this purpose, is in [`examples
 
 ## Roadmap
 
-Next up are guided library setup, material sets that group texture maps together, and more control over 3D previews. The full list, with released and planned work kept apart, is in [ROADMAP.md](ROADMAP.md).
+Next up are finding files that have been moved, testing on more PCs, and a code-signed installer. The full list, with released and planned work kept apart, is in [ROADMAP.md](ROADMAP.md).
 
 ## Support development
 
