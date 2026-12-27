@@ -101,6 +101,7 @@ No assets to hand? Choose **Try the demo library** instead. The longer version i
 | --- | --- |
 | **Operating system** | Windows 10 (version 1809 or later) or Windows 11, 64-bit |
 | **Download** | 19 MB |
+| **Installed size** | 54 MB |
 | **Your library** | Stays where it is. Folio adds a catalogue and small preview images |
 | **Other downloads** | None. FFmpeg is optional, for video frames and compressed audio details |
 | **Graphics card** | Not needed. Previews are drawn by the processor |
