@@ -4,8 +4,7 @@
 
 Please do not open a public issue for a security problem.
 
-1. Use [GitHub's private report form](https://github.com/ABritishGameDev/inertis-folio-releases/security/advisories/new). Only the maintainers can see it.
-2. If that form is not available to you, use the [Inertis Studios contact page](https://inertisstudios.co.uk/contact/) and say that it is a security report. Leave the technical details out until we reply with a private way to send them.
+Use the [Inertis Studios contact page](https://inertisstudios.co.uk/contact/) and say that it is a security report. Leave the technical details out until we reply with a private way to send them.
 
 Helpful details: the version, your Windows version, what an attacker could do, and the steps to reproduce it. Please remove personal data and credentials from anything you attach.
 
